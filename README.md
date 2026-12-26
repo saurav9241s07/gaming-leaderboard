@@ -410,3 +410,16 @@ This project is licensed under the MIT License.
 <p align="center">
   Built with ❤️ for high-performance gaming leaderboards
 </p>
+## Architecture Study
+
+- PostgreSQL stores player and game session data.
+- Redis Sorted Sets maintain player rankings.
+- Express.js handles score submission and leaderboard APIs.
+
+## Planned Improvements
+
+- Weekly and monthly leaderboards
+- Player performance analytics
+- Real-time leaderboard updates
+
+Original project by ADARSH1115.
